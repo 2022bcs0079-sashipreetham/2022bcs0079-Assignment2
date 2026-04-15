@@ -1,0 +1,3 @@
+data/raw/customer_churn.csv
+data/processed/data.csv
+venv/
